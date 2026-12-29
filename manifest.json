@@ -1,7 +1,7 @@
 {
     "name": "Construct_Hands",
     "description": "Error: Biological data corrupted; report to Medical immediately.",
-    "version_number": "1.0",
+    "version_number": "1.0.0",
     "dependencies": ["BepInEx-BepInExPack-5.4.2305"],
     "website_url": "https://github.com/starlikestylus/Construct-Hands"
 }
